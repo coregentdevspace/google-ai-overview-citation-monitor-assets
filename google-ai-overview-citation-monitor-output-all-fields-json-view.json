@@ -1,0 +1,2522 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "query": "best project management software for small teams",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "The best project management software for a small team depends on your workflow, budget, and whether you need client billing, agile tracking, or simple task boards. \nBest by Team & Workflow Type\nVisual Kanban & Quick Setup (Trello): Simple board-based task tracking with a free tier that supports up to 10 collaborators and 10 boards per workspace. \nCross-Functional Work & Clear Ownership (Asana): Strong for coordinating tasks across different business functions with list, board, and calendar views. \nClient-Facing Work & Billing (Teamwork): Named an Editors' Choice by PCMag for client-based work, with built-in billing/invoicing and AI features (though it may feel heavy if you only want basic task tracking). \nBudget-Friendly Growth (Zoho Projects): Named an Editors' Choice by PCMag for growing teams, with paid plans starting around $4 per user per month and strong tie-ins to Zoho tools. \nFlat-Rate Simplicity (Basecamp): Uses a straightforward tile-based interface and flat-rate pricing starting at $29/month (plus a limited free tier), trading away deeper features like Gantt charts and automations for simplicity. \nSoftware & Agile Teams (Linear or Jira): Commenters on Reddit r/SaaS agree that Linear fits product and engineering teams well, while Jira suits development teams with established Agile/Scrum workflows and Atlassian setups (with a free tier up to 10 users on one site). \nCustom Databases & All-in-One Flexibility (Notion, ClickUp, Airtable): Useful when you want customizable workspaces, docs, or structured tables, though high flexibility can sometimes add setup overhead. \nTo compare free tiers across several platforms side by side, check out Zapier for breakdowns of Trello, Asana, Wrike, Airtable, and Jira. \nTo narrow this down for your team, tell me:\nHow many people are on the team and your target budget (free vs. paid per user)\nWhat type of work you manage (client projects, software development, marketing, or internal ops)\nMust-have features like time tracking, invoicing, Kanban boards, or calendar/Gantt views\nSponsored\nYou might consider these options:\nZoho\nProject management made extremely easy with Zoho Projects\nProject-Management.com\nTop 10 Project Management - Here's the Best of 2026\nOur expert guide matches your needs to the best project management software of 2026.\nSelecting by Team Function: Commenters agree that choosing project management software should align directly with team composition...\n# Table of Contents Table of Contents Whether you are working on a project with a small team of coworkers or dozens across several...\nTop free tools: Trello (10 boards per workspace, unlimited cards, unlimited Power-Ups, up to 10 collaborators); Asana (unlimited p...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Trello",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 6,
+    "citedDomains": [
+      "reddit.com",
+      "zapier.com",
+      "pcmag.com",
+      "youtube.com",
+      "icagile.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/SaaS/comments/1ps7lis/best_project_management_software_2026_for_small/",
+        "title": "best project management software 2026 for small teams, what ... - Reddit",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://zapier.com/blog/free-project-management-software/",
+        "title": "The best free project management software in 2026 | Zapier",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.pcmag.com/picks/the-best-project-management-software",
+        "title": "The Best Project Management Software We've Tested for 2026 | PCMag",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pcmag.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=QT07E_rw-b8&t=216",
+        "title": "I Ranked Every Project Management Tool (TIER LIST), Video, watch on YouTube",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hCsvOzL1b8Y&vl=en-US&t=21",
+        "title": "What is the best tool for project management, Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.icagile.com/resources/honest-review-of-6-personal-project-management-tools-with-kanban-view",
+        "title": "ICAgile",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "icagile.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 2,
+    "capturedAt": "2026-11-27T10:37:38.473Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "best project management tools for agencies",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "The best project management software for agencies depends on whether you need an all-in-one agency operations platform or a flexible task and workflow tool. Top options include Productive, Scoro, Ravetree, Monday.com, and Zoho Projects. \nProductive: Built for agencies and consultancies to manage client projects, budgets, profitability, resource planning, time tracking, and invoicing in one place. Connects with tools like QuickBooks, Xero, HubSpot, and Slack. \nScoro: Strong for real-time project budget tracking, profitability, and agency financial management. \nRavetree: An all-in-one agency operations platform combining project management, resource planning, retainers, billing, CRM, and client portals. \nMonday.com: Flexible for managing end-to-end project stages, team workflows, and reporting across marketing or creative teams. \nZoho Projects: A budget-friendly option with time tracking, reporting, and strong integration with the Zoho CRM and invoicing suite. \nAgency practitioners in this Reddit thread also frequently discuss tools like ClickUp, Accelo, Asana, Wrike, and Basecamp depending on team size and retainer workflows. \nTo help narrow this down, share a bit about your setup:\nAgency type and team size (e.g., creative, marketing, dev; small team vs. multi-department)\nMust-have features (e.g., retainer billing, profitability tracking, client portals, time tracking)\nExisting tools you need to integrate with (such as QuickBooks, Xero, or HubSpot)\nBest Project Management Software For Agencies?: r/agency Skip to main content Best Project Management Software For Agencies?: r/\nRavetree: All-in-one project management and operations platform for agencies. Core Features: Project Management, Time & Expense, R...\nProductive: Agency management and professional services automation software for agencies, consultancies, and professional services...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Monday.com",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 5,
+    "citedDomains": [
+      "ravetree.com",
+      "productive.io",
+      "reddit.com",
+      "youtube.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.ravetree.com/solutions/project-management-software-for-agencies",
+        "title": "Project Management Software for Agencies",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "ravetree.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://productive.io/",
+        "title": "Agency Management & Professional Services Automation Software",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "productive.io",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/agency/comments/1endlq2/best_project_management_software_for_agencies/",
+        "title": "Best Project Management Software For Agencies? - Reddit",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=QT07E_rw-b8&t=216",
+        "title": "I Ranked Every Project Management Tool (TIER LIST), Video, watch on YouTube",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oICi7bL1ZAk&vl=en",
+        "title": "5 Best Marketing Project Management Software in 2026 (AI Features ..., Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:37:44.611Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "free project management software",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Strong free project management software options include Jira for agile workflows (free up to 10 users), OpenProject for open-source classic, agile, or hybrid management, and tools like Trello, ClickUp, Asana, Zoho Projects, and Freedcamp depending on team size and needed views. \nVisual Boards & Simple Task Tracking\nTrello: Offers Kanban boards, up to 10 collaborators, and up to 10 boards per workspace on its free plan. Reviewers note its simple setup and helpful archive-before-delete safety step. \nAsana: Supports list, board, and calendar views with a clean layout and filtering options. Free-tier limits vary by plan details—such as up to 10 users in ICAgile's review or unlimited projects/tasks for up to 2 users in Zapier's overview. \nFeature-Rich Free Tiers & Small Teams\nClickUp: Provides multiple views, task timers, docs, and built-in AI on its free tier. Reviewers highlight its breadth of features, while noting a busy interface and bright default screens. \nZoho Projects: Includes task lists, milestones, a color-coded calendar, and finish-to-start Gantt charts on its free tier for up to 3 projects, 5 users, and 5 GB of storage. \nFreedcamp: Offers core project management tools—including task lists, Kanban boards, calendars, wikis, and discussions—free for teams, while locking Gantt charts and time tracking behind paid plans. \nAgile & Open Source\nJira: Built for Agile and Scrum teams with visual task boards, timelines, and automations, free for up to 10 users.\nOpenProject: Features a free, open-source Community edition for classic, agile, and hybrid project management, with self-hosted and cloud options. \nIn a Reddit r/projectmanagement discussion, opinions are mixed on which free tools are best and whether every suggested option is truly free or open source. Most free tiers cap users, projects, or advanced features like Gantt charts and time tracking. \nTo help narrow this down, tell me about:\nHow you plan to use it (solo tasks, client projects, or software/agile sprints)\nTeam size and setup preference (cloud-hosted vs. self-hosted)\nMust-have features (such as Kanban boards, Gantt charts, time tracking, or file storage)\nTool Recommendations: Various free project management tools are suggested, including Taskade, Notion, Planner, Trello, Jira (free...\n# Best free project management software to boost efficiency Free, cloud-based project management software, such as Jira and Conflu...\nTop free tools: Trello (10 boards per workspace, unlimited cards, unlimited Power-Ups, up to 10 collaborators); Asana (unlimited p...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Trello",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 9,
+    "citedDomains": [
+      "atlassian.com",
+      "openproject.org",
+      "reddit.com",
+      "zapier.com",
+      "youtube.com",
+      "zoho.com",
+      "freedcamp.com",
+      "icagile.com",
+      "pcmag.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.atlassian.com/software/jira/features/free-project-management-software",
+        "title": "Free Project Management Software | Atlassian",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "atlassian.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.openproject.org/",
+        "title": "OpenProject - Open Source Project Management Software",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "openproject.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/projectmanagement/comments/1b0lfvi/what_is_the_best_free_project_management_tool/",
+        "title": "What is the best free project management tool ... - Reddit",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://zapier.com/blog/free-project-management-software/",
+        "title": "The best free project management software in 2026 | Zapier",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2mLnE3m5-QA&vl=en&t=129",
+        "title": "8 Best Free Online Project Management Tools, Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.zoho.com/projects/free-project-management.html",
+        "title": "Free Project Management & Planning Software [2026] - Zoho Projects",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zoho.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://freedcamp.com/",
+        "title": "Freedcamp - Free Project Management",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "freedcamp.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.icagile.com/resources/honest-review-of-6-personal-project-management-tools-with-kanban-view",
+        "title": "ICAgile",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "icagile.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.pcmag.com/picks/the-best-project-management-software",
+        "title": "The Best Project Management Software for 2026 - PCMag",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pcmag.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:37:58.704Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "project management software for construction",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Construction project management software centralizes schedules, budgets, RFIs, change orders, drawings, and field logs in one platform. The right tool depends on your business size, project type, and whether you need cloud collaboration or offline/desktop tools. \nTop Platforms by Use Case\nLarge Commercial & General Contractors: Procore and Autodesk Build handle end-to-end project management, field operations, quality/safety, and cost tracking across large or high-volume portfolios. Trimble (such as ProjectSight) supports document control, financials, and reality capture. \nResidential Builders & Remodelers: Buildertrend covers proposals, schedules, change orders, job costing, and client portals. Houzz Pro and Projul also target residential, remodeling, and small-to-midsize contractors. \nSmall-to-Midsize & Specialty Contractors: Contractor Foreman and RedTeam Flex offer accessible project tracking, estimating, or job costing. For drawing markups and submittals, teams often pair a platform with Bluebeam. \nScheduling & Desktop Tools: Microsoft Project and Oracle Primavera P6 remain standards for complex schedules, while standalone desktop/offline options like Microsoft Project 2021 Professional or one-time download tools on Etsy/web avoid ongoing subscriptions. \nKey Considerations\nConstruction-Specific vs. General Tools: Opinions are mixed on Reddit's r/ConstructionManagers. Some contractors like customizing general tools (such as Monday.com, Airtable, or ClickUp) for bids and tracking, while others warn they lack construction-specific features like progress billing, retention, and committed vs. actual cost tracking. \nCore Features to Check: Look for Gantt/dependency scheduling, job costing and change orders, mobile field access (daily logs, punch lists, photos), and accounting/ERP integrations. For more on evaluating tools, see Texas A&M University College of Architecture. \nTo narrow down the best fit, tell me:\nHow you plan to use it (residential, commercial, remodeling, or specialty trade, and your team size)\nWhat you need it to work with (accounting/ERP software, BIM/CAD tools, or mobile field crews)\nSpecific preferences (subscription vs. one-time purchase, budget range, or must-have features)\nSponsored\nYou might consider these options:\nBuildOps\nBuilt for commercial construction contractors to simplify every project.\nZoho\nBuild a solid foundation for your construction projects with Zoho Projects. Sign up today.\ncustomexcelspreadsheets.com\nBuild estimates faster with custom Excel tools for pricing, job costs and proposals.\nIn the following sections, we explore diverse platforms, construction practices, and technological integrations currently redefini...\nBuildertrend: Construction management software and app trusted by 20,000+ builders across two decades of expertise; serves home bu...\nTrimble construction project management: ProjectSight, Trimble Unity, B2W Schedule; 800+ companies rely on ProjectSight for single...\nShow all",
+    "brandMentioned": false,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Monday.com",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 8,
+    "citedDomains": [
+      "arch.tamu.edu",
+      "trimble.com",
+      "buildertrend.com",
+      "bluebeam.com",
+      "reddit.com",
+      "youtube.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.arch.tamu.edu/news/2026/05/12/top-construction-management-software-tools/",
+        "title": "Top Construction Management Software Tools - Texas A&M University College of Architecture",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "arch.tamu.edu",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.trimble.com/en/solutions/project-management",
+        "title": "Construction Project Management | Trimble",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "trimble.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://buildertrend.com/",
+        "title": "Buildertrend: Construction Management Software & App",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "buildertrend.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.bluebeam.com/resources/glossary/construction-project-management-software/",
+        "title": "Construction Project Management Software: Features, Types and How to Choose | Bluebeam",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "bluebeam.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/ConstructionManagers/comments/1aocj9c/construction_management_software_recommendations/",
+        "title": "Construction management software recommendations - Reddit",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/yRPSxDb4tAA",
+        "title": "Project Management Software: Which One is Best?, Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=lWj5he2dGjk&t=47",
+        "title": "Top 5 Construction Software for 2026 (Projects, Scheduling, Estimating & ..., Video, watch on YouTube",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fZm4rEtkPBc&vl=en-US&t=14",
+        "title": "7 Best Construction Project Management Software 2026 (Full ..., Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:38:17.107Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "best task management app",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "The best task manager app depends on how you plan and work, with standing out as the most versatile overall choice for fast task capture, recurring schedules, and cross-platform use. \nTop Picks by Use Case\nBest Overall: Todoist offers natural language input, custom filters, calendar views, and shared spaces for both personal and team tasks. \nBest Calendar & Time-Blocking Focus: Sunsama guides daily planning and time-blocking alongside calendars, while users on Reddit reach a consensus on TickTick as a strong option that pairs well with Google Calendar. \nBest Built-In / Free Options: Apple Reminders works well on iOS and Mac with tags, Smart Lists, and location triggers, Microsoft To Do suits simple daily lists, and Google Tasks fits lightweight work inside Google Calendar and Workspace. \nBest for All-in-One Workspaces & Teams: Notion combines tasks with docs and notes, and Asana bridges task tracking and larger team project management. \nFor deeper comparisons and breakdowns by method or platform, see PCMag and Medium. \nTo narrow this down to the right fit, tell me:\nHow you plan to use it (solo daily to-dos, time-blocking, or team projects)\nWhat devices and calendars you need it to sync with\nYour budget preference (free tier vs. paid subscription)\nSponsored\nYou might consider these options:\nZoho\nTask Management is now easier than ever with Zoho Projects. Try for free!\nTickTick Recommendation: TickTick is frequently recommended as a task management app that works well with Google Calendar.\nTask Management Apps (32 tested): Ideal setup is 2 apps (one for projects notes, one for tasks), avoiding keeping everything in no...\n# Table of Contents * Our Top Tested Picks * Best Overall * Best for Teams * Best for the Getting Things Done Method * Best for th...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 10,
+    "citedDomains": [
+      "todoist.com",
+      "reddit.com",
+      "faun.pub",
+      "pcmag.com",
+      "linkedin.com",
+      "youtube.com",
+      "zapier.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.todoist.com/",
+        "title": "Todoist | A To-Do List to Organize Your Work & Life",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "todoist.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/ProductivityApps/comments/1gyvf1w/help_me_find_a_good_task_management_app/",
+        "title": "Help me find a good task management app - Reddit",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://faun.pub/i-tried-32-task-management-apps-my-top-list-what-i-chose-d145e1473e3e",
+        "title": "faun.pub",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "faun.pub",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.pcmag.com/picks/the-best-task-management-apps",
+        "title": "The Best Task Management Apps We've Tested for 2026 | PCMag",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pcmag.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.linkedin.com/posts/kirsti-lang_i-have-tested-around-70-productivity-apps-activity-7501274462349316099-CovG",
+        "title": "here's my tier list of some of the most popular ones. ~ task manager edition ... by Kirsti Lang on LinkedIn - Segment Duration: 2 minutes 1 second - Starts at: 9 seconds - Total Duration: 2 minutes 25 seconds",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "linkedin.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zayyBD65GhI",
+        "title": "5 Free To-Do List Apps That Actually Keep You Organized, Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/Wu35NlrVyMk",
+        "title": "Ranking task apps, Video, watch on YouTube",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://zapier.com/blog/best-todo-list-apps/",
+        "title": "7 best to do list apps of 2026 | Zapier",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_n5IeUZK3FU&t=37",
+        "title": "My Top 5 FREE Task Management Apps That Changed My Life!, Video, watch on YouTube",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/RDJgJihyDcQ",
+        "title": "Top 10 productivity apps to have ⚡️, Video, watch on YouTube",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:38:34.405Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "kanban board software",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Kanban board software helps teams visualize workflows using columns (such as To Do, In Progress, and Done) and cards to track tasks, set work-in-progress (WIP) limits, and spot bottlenecks. The best choice depends on your team size, technical needs, and budget. \nPopular Options by Use Case\nSimple & Visual: Trello offers straightforward drag-and-drop boards that work well for small teams and personal projects, while Kanban Tool provides real-time collaboration, analytics, and an AI assistant for workflow setup. Most users on Reddit agree that Trello fits smaller teams looking for simplicity, and Kanban Tool mimics physical boards well. \nSoftware & Technical Teams: Jira supports customizable workflows, WIP limits, automation, and code linking for engineering and product teams. Reddit users also note a consensus around tools like Linear and Teamhood for technical workflows. \nAll-in-One Workspaces: Asana, monday.com, Notion, and ClickUp combine Kanban boards with timelines, calendars, docs, and automations for cross-functional or marketing projects. \nOpen-Source & Self-Hosted: Kanboard, Wekan, and Taiga offer free, self-hosted alternatives if you want full control over your data and hosting. \nWhat to Look For\nWIP Limits & Flow Analytics: Helps prevent bottlenecks and track cycle time.\nAutomation & Integrations: Reduces manual updates and connects with tools like GitHub, Slack, or Google Workspace.\nMultiple Views: Useful if your team also needs list, calendar, or timeline views alongside boards. \nTo narrow down the best fit, tell me:\nHow you plan to use it (personal tasks, software development, marketing, or operations) and team size\nWhat tools it needs to integrate with (such as GitHub, Slack, or Google Workspace)\nBudget or hosting preferences (free tier, paid cloud plan, or self-hosted)\nSponsored\nIf you're looking for a tool for software development, here's an option to consider:\nAtlassian Jira\n120k Teams Trust Jira to Plan, Track & Launch World-class Products. Try for Free.\nSpecific Kanban Tool Recommendations: Recommended Kanban tools include Trello for its simplicity, suitable for smaller teams; Team...\nProduct: Kanban Tool online Kanban board and visual project management software. Core Functions: Real-time team collaboration, wor...\nCore Features: Customizable cards (assignee, due date details); Real-time task tracking (to-do to done); Automated workflows (pred...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Trello",
+      "Monday.com",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [
+      "trello.com"
+    ],
+    "citationCount": 10,
+    "citedDomains": [
+      "planview.com",
+      "kanbantool.com",
+      "reddit.com",
+      "atlassian.com",
+      "youtube.com",
+      "kanboard.org",
+      "miro.com",
+      "trello.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.planview.com/resources/articles/kanban-board-software-for-development-teams-a-buyers-guide/",
+        "title": "What is Kanban Board Software, Its Benefits, & more - Planview",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "planview.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://kanbantool.com/",
+        "title": "Kanban Tool - Kanban Boards for Business | Kanban Software",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "kanbantool.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/projectmanagement/comments/1cqv0dy/best_kanban_tools_for_switching_from_scrum/",
+        "title": "Best Kanban tools for switching from Scrum : r/projectmanagement - Reddit",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.atlassian.com/software/jira/features/free-kanban-board",
+        "title": "Free Kanban Board: Organize and Optimize Your Projects | Atlassian",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "atlassian.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2-wzWxRqSwo&vl=en&t=18",
+        "title": "10 Best Kanban Software Tools That'll Actually Make You productive in 2025, Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://kanboard.org/",
+        "title": "Kanboard",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "kanboard.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://miro.com/kanban/",
+        "title": "FREE Kanban Tool Online | Miro",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "miro.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zsYX5_0nrD0&t=95",
+        "title": "Tool 22 | Wekan: Open Source Kanban Board, Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=mP3JaiokrLE&t=145",
+        "title": "Top 5 Best Kanban Open Source Solutions for 2023, Video, watch on YouTube",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://trello.com/templates/engineering/kanban-dev-board-lvRpONOJ",
+        "title": "Kanban Dev Board",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "trello.com",
+        "matchedTarget": null,
+        "matchedCompetitor": "trello.com"
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:38:47.617Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "best tools for remote team collaboration",
+    "queryGroups": [
+      "Category"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "The best collaboration tools for remote teams depend on how your group communicates, tracks work, and shares documents. Top options fall into four main categories:\nChat & Video Conferencing: Slack, Microsoft Teams, and Zoom handle instant messaging, channels, and video calls. Google Meet and Google Chat also support live calls, status updates, and meeting recordings. \nProject & Task Management: Asana, Trello, and Monday.com help teams organize tasks into boards, lists, and timelines. Notion and Todoist are also widely used for tracking work and notes. \nDocument & File Collaboration: Google Workspace (Docs, Sheets, Slides) and Microsoft 365 (Word, Excel, PowerPoint) allow real-time co-editing and version history. \nAsync Video & Visuals: Loom works well for async video updates, while Canva helps teams co-create presentations. \nUsers on r/remotework agree that tools like Slack, Notion, Loom, and Monday.com are strong choices, though the right fit depends on your team's specific needs. \nTo help narrow down the best options, share a bit about your setup:\nHow your team works (real-time chat vs. asynchronous updates, team size)\nExisting software (Google Workspace, Microsoft 365, or specific apps you need to integrate)\nBudget preferences (free plans vs. paid tiers)\nReddit\nCollaboration Tools: Tools like Brosix, Notion, Loom, Slack, monday.com, and Todoist are recommended for team collaboration and ta...\nTop Google Workspace Collaboration Tools for Remote Teams\nGoogle Workspace offers several collaboration tools for remote teams, prioritizing real-time synchronization of documents. It elim...\n4m\nBest Collaboration Tools for Leading Remote Teams\ngame where things get missed. and we can't get the message across to all of our teams at the same time tons of different project m...\n7:13\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Trello",
+      "Monday.com"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 5,
+    "citedDomains": [
+      "youtube.com",
+      "splashtop.com",
+      "microsoft.com",
+      "m.youtube.com",
+      "reddit.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.youtube.com/watch?v=8FmTGAtXvKA&t=30",
+        "title": "Top Google Workspace Collaboration Tools for Remote Teams, Video, watch on YouTube",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.splashtop.com/blog/remote-collaboration",
+        "title": "Splashtop",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "splashtop.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/microsoft-teams/collaboration",
+        "title": "Online Collaboration Tools and Apps for Business",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "microsoft.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://m.youtube.com/watch?v=J6-RKBNGyqk",
+        "title": "Best Collaboration Tools for Leading Remote Teams, Video, watch on YouTube",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "m.youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/remotework/comments/1kv6lat/what_are_some_of_the_best_team_collaboration/",
+        "title": "What are some of the best team collaboration tools for remote work?",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:39:04.001Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "asana vs trello",
+    "queryGroups": [
+      "Comparison"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Choose Trello for simple, visual Kanban boards and budget-friendly small-team task tracking. Choose Asana for complex projects, multi-view planning (lists, timelines, calendars), dependencies, and organization-wide reporting. \nKey Differences\nViews & Workflow: Trello centers on visual Kanban boards with lists and cards, relying on Power-Ups for extra views like timelines. Asana offers list, board, timeline, and calendar views natively, plus task dependencies and multi-project task assignment. \nEase of Use vs. Depth: Trello has a minimal learning curve and quick setup, making it easy to adopt without over-engineering. Asana takes longer to learn but scales better for larger teams, cross-functional workflows, and detailed reporting. \nPricing: Both offer free tiers. Trello's paid plans generally start lower (around $5–$6/user/month billed annually), while Asana's paid plans cost more (around $10.99–$13.49/user/month billed annually) for deeper project management features. \nFor a deeper breakdown of features and pricing trade-offs, see Forbes Advisor or Cotera. \nWatch these side-by-side comparisons to see how Trello's visual boards and Asana's project views work in practice:\n55s\nAsana vs Trello | Which Is Best For Project Management?\n6 months ago\nYouTube · Thrive Media\n58s\n2 months ago\nYouTube · HelperMan\n0:59\nTrello vs Asana: Choose Best Project Management Tool for you!\n2.2K views · 1 year ago\nYouTube · KnowHow Academy\nIf you share your team size, project complexity, and must-have features (such as timelines, dependencies, or budget limits), I can recommend which tool fits best.\nAsana vs Trello: Asana features AI Teammates, AI Studio, Asana Academy onboarding, multiple native views (list, board, timeline, c...\nTrello vs Asana | Side by Side Comparison - Which is best?\nTrello and Asana are popular project management tools suitable for small business owners due to their quick setup and accessibilit...\n11m\nAsana: Kanban boards, Gantt charts, calendars, timelines, lists; collaborative notes, image proofing, chat; 200+ integrations; das...\nShow all",
+    "brandMentioned": true,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": [
+        "https://asana.com/compare/asana-vs-trello"
+      ]
+    },
+    "competitorsMentioned": [
+      "Trello"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 10,
+    "citedDomains": [
+      "asana.com",
+      "youtube.com",
+      "tasksboard.com",
+      "forbes.com",
+      "cotera.co",
+      "zapier.com",
+      "efficient.app"
+    ],
+    "citations": [
+      {
+        "url": "https://asana.com/compare/asana-vs-trello",
+        "title": "Asana vs. Trello - See Trello Alternatives • Asana",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EGXPQXmS-o4&t=77",
+        "title": "Trello vs Asana | Side by Side Comparison - Which is best?, Video, watch on YouTube",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://tasksboard.com/blog/trello-vs-asana-comparison",
+        "title": "Trello vs Asana: Full Comparison for 2026 - TasksBoard",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "tasksboard.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.forbes.com/advisor/business/software/asana-vs-trello/",
+        "title": "Asana Vs. Trello – Forbes Advisor",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "forbes.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://cotera.co/articles/asana-vs-trello-comparison",
+        "title": "Asana vs Trello: We Outgrew One in Three Months - Cotera",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "cotera.co",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/En4S2Et4QV4",
+        "title": "Trello vs Asana: Choose Best Project Management Tool for you !, Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://zapier.com/blog/trello-vs-asana/",
+        "title": "Trello vs. Asana: Which PM tool is better? | Zapier",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=GF97Ojti0WI&t=51",
+        "title": "Trello vs Asana: Which one should you get?, Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://efficient.app/compare/asana-vs-trello",
+        "title": "Asana vs Trello: Which Should You Choose? | Efficient App",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "efficient.app",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2b7djEE8NKI",
+        "title": "Trello vs Asana - Which is Better?",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:39:19.61Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "asana vs monday.com",
+    "queryGroups": [
+      "Comparison"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Asana is best for structured project management, dependencies, and goal tracking, while monday.com is best as a customizable visual \"Work OS\" across multiple departments and workflows. \nKey Differences\nCore Focus: Asana centers on tasks, timelines, dependencies, and company goals. monday.com acts as a broader visual platform with boards, columns, dashboards, and dedicated products like CRM, Dev, and Service. \nInterface & Setup: Asana offers a cleaner, more structured layout that is often quicker to adopt out of the box. monday.com features colorful, spreadsheet-like boards with deeper customization that can take more initial setup and risk visual clutter. \nTask Assignment & Reporting: monday.com allows multiple assignees per task and offers extensive dashboard widgets. Asana generally uses single-assignee tasks for clearer ownership and focuses on cross-project alignment and goal-tied reporting. \nPricing & Seat Minimums: Both offer free plans, though paid plans require minimum seat counts (typically starting at 2 users for Asana and 3 users for monday.com). Exact plan tiers and per-seat pricing vary by billing cycle and feature level. \nCommunity & Review Perspectives\nThere is a consensus on Reddit that Asana is often favored for straightforward project management, ease of use, and reporting, while monday.com's multi-assignee support can help or blur ownership depending on the team, and paid tier costs should be weighed carefully. Comparisons from Zapier and Asana also highlight Asana's workflow and custom-field consistency alongside monday.com's board customization and broader Work OS scope. \nThis video compares both platforms' workflows, interfaces, and strengths to help you see how each handles everyday team work:\n39s\nAsana vs Monday com - Which is Better?\n4 months ago\nYouTube · HelperMan\nShare your team size, main use cases (such as marketing, software sprints, or client projects), and budget, and I can help narrow down which tool fits better.\nAsana Preference: Asana is generally preferred over Monday for project management due to being more intuitive, flexible, and custo...\nAsana lets teams of all sizes add unlimited custom fields—like priority, stage, or channel—to any project for tracking and visual...\n# Asana vs. monday: Which project management software is best? [2026] * These days, both platforms offer sophisticated solutions t...\nShow all",
+    "brandMentioned": true,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": [
+        "https://asana.com/compare/asana-vs-monday-com"
+      ]
+    },
+    "competitorsMentioned": [
+      "Monday.com"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 10,
+    "citedDomains": [
+      "taskrhino.ca",
+      "asana.com",
+      "wrike.com",
+      "reddit.com",
+      "youtube.com",
+      "zapier.com",
+      "till-freitag.com",
+      "experte.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.taskrhino.ca/project-management-software/monday-vs-asana/",
+        "title": "monday.com vs Asana (2026): Real Costs and Who Each Fits - TaskRhino",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "taskrhino.ca",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://asana.com/compare/asana-vs-monday-com",
+        "title": "Asana vs. Monday.com - See Monday Alternatives",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.wrike.com/blog/asana-vs-monday-vs-wrike/",
+        "title": "Asana vs. Monday.com: A detailed comparison & alternative",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "wrike.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/projectmanagement/comments/174v9yp/asana_vs_monday/",
+        "title": "Asana vs. Monday : r/projectmanagement - Reddit",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=i5gPpQTWg9U&t=407",
+        "title": "Monday.com Vs Asana | Which One is Better (2026), Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://zapier.com/blog/monday-vs-asana/",
+        "title": "Asana vs. monday: Which is best? [2026]",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://till-freitag.com/en/blog/monday-vs-asana-project-management",
+        "title": "monday.com vs. Asana: Which Project Management Tool Fits Your Team?",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "till-freitag.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=za3aC4mP2jw&t=49",
+        "title": "Asana vs Monday.com | Which Project Management Tool Should You ..., Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=nkYEyxboHas",
+        "title": "monday.com vs asana: The Ultimate Project Management Showdown, Video, watch on YouTube",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.experte.com/project-management/asana-vs-monday",
+        "title": "Asana vs. monday: Which Project Management Tool Is Right for You? | EXPERTE.com",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "experte.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:39:37.603Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "trello alternatives",
+    "queryGroups": [
+      "Comparison"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "The best Trello alternative depends on how you work, with top options including ClickUp, Notion, Asana, monday.com, Microsoft Planner, and Superthread. \nAll-in-One & Flexible Workspaces\nClickUp: Combines Kanban boards with lists, calendars, docs, time tracking, and automations. \nNotion: Pairs Kanban boards with notes, wikis, databases, and calendars for big-picture planning and documentation. \nAirtable: Blends spreadsheet grids with Kanban, calendar, and gallery views for structured data and workflows. \nStructured Project Management\nAsana: Offers tasks, subtasks, priorities, and native task dependencies for team workflows. \nmonday.com: Provides visual boards with list, timeline, calendar, and Kanban views alongside dashboards and automations (note a 3-seat minimum on paid plans). \nMicrosoft Planner: Combines Planner, To Do, and Project features with Gantt charts, dependencies, and workload tracking for Microsoft-centric teams. \nFree & Open-Source Options\nSuperthread: Commenters on Reddit agree it serves as a strong Trello alternative, noting its free plan includes unlimited cards, team members, and boards plus a Trello importer. \nOpen-source Kanban tools: You can self-host or explore tools like Wekan, Taiga, Kanboard, Planka, Vikunja, or Leantime. Opensource.com compares five open-source Trello alternatives covering kanban boards, task management, and project tracking. \nFor a broader breakdown of current options across pricing tiers, see Zapier. \nTo narrow this down, what matters most to you:\nFree or low cost (including self-hosted/open source)\nMore views and features (like timelines, docs, or dependencies)\nA simple Kanban board similar to Trello's interface\nSuperthread Features: Commenters agree that Superthread serves as an effective Trello alternative, highlighting that its free plan...\nOpen source Trello alternatives: Taiga (Python/Django/AngularJS, GNU Affero GPL, custom fields, points system, Trello/Jira/Github/\n# How we evaluate and test apps Given that some of Trello's features may leave you wanting more, this roundup focuses on Trello al...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Trello",
+      "Monday.com",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 7,
+    "citedDomains": [
+      "reddit.com",
+      "jasminegram247.medium.com",
+      "lovable.dev",
+      "zapier.com",
+      "opensource.com",
+      "youtube.com",
+      "itsfoss.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/trello/comments/1b7g4sm/completely_free_alternatives_to_trello/",
+        "title": "Completely free alternatives to Trello - Reddit",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://jasminegram247.medium.com/best-free-alternatives-to-trello-for-task-management-6ffa16326b6f",
+        "title": "Medium · iamjasmine",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "jasminegram247.medium.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://lovable.dev/guides/10-trello-alternatives-for-project-management",
+        "title": "10 Trello Alternatives for Project Management in 2026 | Lovable",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "lovable.dev",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://zapier.com/blog/trello-alternatives/",
+        "title": "The 9 best Trello alternatives in 2026 (free and paid)",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://opensource.com/alternatives/trello",
+        "title": "5 open source alternatives to Trello | Opensource.com",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "opensource.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oAFvdMHPAAY&t=39",
+        "title": "5 Trello Alternatives - Are They Really Worth It? | Productivity & Project ..., Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://itsfoss.com/open-source-trello-alternatives/",
+        "title": "7 Open Source Trello Alternatives For Your Kanban Boards",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "itsfoss.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:39:48.402Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "monday.com alternatives",
+    "queryGroups": [
+      "Comparison"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Top alternatives to monday.com include ClickUp, Asana, Plaky, Smartsheet, Wrike, Teamwork, Hive, and Infinity, depending on your budget and workflow needs. \nClickUp: Flexible all-in-one workspace with task boards, custom views, automations, and light CRM features at lower tiers. Users on Reddit r/Asana agree that it provides similar dashboard, table, and integration features at a lower cost than monday.com. \nAsana: Best for structured task tracking, workflows, automations, and cross-team coordination. \nPlaky: Budget-friendly option with a free tier, unlimited users on free/paid plans, boards, custom fields, and time tracking starting at $3.99/user/month billed annually. \nSmartsheet: Ideal for spreadsheet-heavy workflows, data logic, finance, and IT project tracking. \nWrike: Built for larger or enterprise teams needing resource planning, proofing, security controls, and advanced reporting. \nTeamwork: Tailored for agencies and client services with billable time tracking and client management. \nHive: Suited for creative and marketing teams with project views, proofing/chat tools, and email integration. \nInfinity: Offers deep hierarchy and customization, including unlimited subfolders and list/table views, starting at $720/year for 10 users. \nTo narrow this down for you, share:\nHow you plan to use it (project management, light CRM, client work, or spreadsheet-style tracking)\nTeam size and budget (free, per-seat budget, or enterprise)\nKey features or integrations you rely on (time tracking, automations, proofing, or specific apps)\nClickUp as an Alternative: ClickUp offers table and dashboard charts on its cheaper tiers, provides task boards for new staff, inc...\n6 monday.com Alternatives: Best for Project Management\nThe video identifies six alternatives to monday.com for project management: Asana, ClickUp, Wrike, Smartsheet, Teamwork, and Hive.\n6:33\nInfinity vs monday.com: Infinity is a customizable project management software alternative to monday.com, starting at $720/year fo...\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Monday.com",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 4,
+    "citedDomains": [
+      "reddit.com",
+      "youtube.com",
+      "plaky.com",
+      "startinfinity.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/Asana/comments/1dosyi2/alternatives_to_mondaycom_need_same_features_at/",
+        "title": "Alternatives to Monday.com (need same features at lower price) - Reddit",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=0ZE0E226_vg",
+        "title": "6 monday.com Alternatives: Best for Project Management, Video, watch on YouTube",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://plaky.com/compare/monday-alternative",
+        "title": "Free monday.com Alternative | Simple, Fast, Professional",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "plaky.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://startinfinity.com/monday-alternative",
+        "title": "A monday.com Alternative: Fully Flexible & Customizable | Infinity",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "startinfinity.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:40:05.503Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "clickup vs asana",
+    "queryGroups": [
+      "Comparison"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "ClickUp is an all-in-one workspace built for deep customization, native docs, time tracking, and complex workflows, while Asana is a focused project management tool known for a clean interface, fast setup, and easy team adoption. \nKey Differences\nCore approach: ClickUp aims to consolidate tasks, docs, whiteboards, chat, and goals into one platform. Asana focuses on structured task and project management without built-in docs or whiteboards. \nEase of use & setup: Asana is quicker to learn and less cluttered out of the box. ClickUp offers far more configuration options, but has a steeper learning curve and requires more setup to avoid clutter. \nViews & features: ClickUp includes 15+ views (including Gantt, Mind Maps, and Whiteboards), native time tracking, and sprint reporting. Asana covers core views (List, Board, Calendar, Timeline, Gantt) and strong workflow/portfolio tools. \nPricing (billed annually): ClickUp offers a free plan for unlimited members (with a 60 MB storage cap) and paid plans starting at $9/user/month (Core) or $17/user/month (Business). Asana offers a free Personal plan for up to 2 users and paid plans starting at $10.99/user/month (Starter) or $24.99/user/month (Advanced). (Some ClickUp pricing guides also list legacy or tier variations like $7–$10 and $12–$19/user/month). \nFor a detailed breakdown of features and plans, see Zapier's ClickUp vs. Asana guide. On Reddit, users generally agree on r/clickup that ClickUp packs in much more functionality and customization than Asana, though that extra power makes it more complex to learn. Meanwhile, opinions are mixed on r/projectmanagement, where some favor ClickUp's versatility and automations while others prefer Asana's cleaner user experience and ease of adoption. \nWhich One Fits Better\nChoose ClickUp if: You want one tool to replace multiple apps, need native time tracking or docs, run complex or multi-client operations, and have time to configure your setup. \nChoose Asana if: You want straightforward project and task tracking, minimal setup time, and a cleaner interface that teams and clients pick up quickly. \nWatch these video comparisons to see how each tool's interface and workflows look in practice:\n44s\n3 months ago\nYouTube · HelperMan\n11:26\nWhy Asana wins over ClickUp\n2.4K views · 7 months ago\nYouTube · MinorCo\n8m\nAsana vs ClickUp: Which One Is Best for Service Providers in 2025?\n1 year ago\nTo narrow this down for your setup, share:\nYour team size and industry/workflow type (such as agency, software sprints, or internal operations)\nMust-have features (like time tracking, built-in docs, automations, or client access)\nWhether you prefer a quick rollout or deep customization\nFunctionality and Complexity: ClickUp offers significantly more features and configurability than Asana, often described as 'Asana...\nSoftware Comparison: ClickUp is often seen as a versatile all-rounder suitable for various tasks, with users finding it good for r...\nMinorCo\nWhy Asana wins over ClickUp\nAsana provides a simpler, more intuitive user experience compared to ClickUp due to its minimalist design and fewer options, which...\n11:26\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [
+      "clickup.com"
+    ],
+    "citationCount": 10,
+    "citedDomains": [
+      "zapier.com",
+      "help.clickup.com",
+      "reddit.com",
+      "zenpilot.com",
+      "youtube.com"
+    ],
+    "citations": [
+      {
+        "url": "https://zapier.com/blog/clickup-vs-asana/",
+        "title": "ClickUp vs. Asana: Which is best? [2026]",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zapier.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://help.clickup.com/hc/en-us/articles/40976728236951-ClickUp-vs-Asana-Features-pricing-and-use-cases",
+        "title": "ClickUp vs Asana: Features, pricing, and use cases – ClickUp Help",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "help.clickup.com",
+        "matchedTarget": null,
+        "matchedCompetitor": "clickup.com"
+      },
+      {
+        "url": "https://www.reddit.com/r/clickup/comments/1axfb83/did_i_do_a_mistake_asana_vs_click_up/",
+        "title": "Did I do a mistake? Asana vs click up : r/clickup - Reddit",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.zenpilot.com/blog/clickup-vs-asana/",
+        "title": "ClickUp vs Asana (2026): When Asana Is the Better Pick | ZenPilot",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "zenpilot.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NU_G6IyZGPI&t=5",
+        "title": "ClickUp vs Asana: 90% of People Choose Wrong, Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/projectmanagement/comments/1rfv0uv/clickup_vs_asana/",
+        "title": "ClickUp vs. Asana : r/projectmanagement - Reddit",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EyKex2wt_JI&vl=en-US&t=81",
+        "title": "Asana vs ClickUp: Which One Is Best for Service Providers in 2025?, Video, watch on YouTube",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8s665yNm2CE",
+        "title": "Why Asana wins over ClickUp, Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ejmKwLbWx2E",
+        "title": "Asana vs ClickUp - Which is Better?",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6aKkRqVFmAw&vl=en",
+        "title": "ClickUp vs Asana: Which is Better? (2026)",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:40:22.502Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "how to manage a project with a small team",
+    "queryGroups": [
+      "How-to"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Managing a small-team project works best when you keep processes lightweight, clarify roles early, and remove bottlenecks quickly. Because small teams have tight margins for error, clear alignment and simple tracking matter more than heavy bureaucracy. \n1. Set a Clear Scope and Plan\nDefine goals and boundaries: State the core objective, deliverables, timeline, and what is out of scope upfront to prevent scope creep.\nBuild a lean plan: Break work into clear tasks, owners, milestones, and due dates—working backward from the end goal. According to PMI, small projects benefit from lightweight versions of core essentials like a brief charter, task list, schedule, and risk list.\nSpot early risks: Spend a few minutes listing top risks and backup plans before execution starts, then review them regularly. \n2. Clarify Roles and Capacity\nAssign ownership: Make sure every task and decision has a clear owner so work does not stall or duplicate.\nCheck workload balance: Confirm team capacity before adding new work, and use 1:1 check-ins to catch burnout or blockers early.\nDocument key steps: Keep simple templates and notes so knowledge is not trapped with a single person. \n3. Streamline Communication and Tracking\nCentralize updates: Keep tasks, files, and status updates in one shared place rather than burying key decisions in long email chains.\nKeep meetings short: Use brief standups or weekly check-ins to surface blockers and align on priorities.\nPick a lightweight tool: Choose software that fits your team's habits without adding busywork—such as Asana, Monday.com, ClickUp, Microsoft Planner/Lists, or a shared spreadsheet. Users on Reddit r/projectmanagement generally agree that keeping tooling simple and aligned with existing workflows works best for very small teams. \n4. Lead by Unblocking and Reviewing\nRemove roadblocks: Step in to clear bottlenecks, resolve quick friction points, and keep stakeholders informed on progress and changes.\nConfirm approvals and wrap up: Get clear sign-offs on deliverables, hand over final files, and hold a short retrospective to capture lessons for the next project. \nIf you share your team size, timeline, and type of project (such as software, marketing, or operations), I can suggest a simple workflow and meeting cadence tailored to your setup.\nAI responses may include mistakes. Learn more\nMarch 23, 2023 — Alternative PM Tools: Other potential tools for consideration include Monday.com (noted for versatility and UI), ClickUp (with an...\nJuly 13, 2022 — Startup project management: High flexibility with high risk, lacking standardization; focus on scope, schedule, budget over qualit...\nSmall projects generally last under six months, involve 10 or fewer team members, have a single objective, narrowly defined scope,\nShow all",
+    "brandMentioned": true,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [
+      "Monday.com",
+      "ClickUp"
+    ],
+    "competitorDomainsCited": [],
+    "citationCount": 10,
+    "citedDomains": [
+      "linkedin.com",
+      "pmi.org",
+      "nationalbusiness.org",
+      "reddit.com",
+      "youtube.com",
+      "toggl.com",
+      "pressbooks.ulib.csuohio.edu",
+      "pm.stackexchange.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.linkedin.com/pulse/effective-fast-moving-project-management-small-teams-nick-broussard",
+        "title": "Effective, fast-moving project management for small teams",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "linkedin.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.pmi.org/learning/library/managing-leading-small-projects-7245",
+        "title": "Managing and Leading Small Projects",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pmi.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://nationalbusiness.org/how-to-reduce-busy-work-for-your-team-2/",
+        "title": "How To Successfully Manage a Small Team (With Tips)",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "nationalbusiness.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/projectmanagement/comments/11zsxqc/best_project_management_tool_for_extremely_small/",
+        "title": "Best project management tools for small teams - Reddit",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Bpd5SRpHEmw&t=22",
+        "title": "Tips for Managing Small Projects Like a Pro, Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=X2rSfFqH-is&t=87",
+        "title": "How to Lead a Project When You're Not the Boss, Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://toggl.com/blog/project-management-tips",
+        "title": "10 Proven Project Management Tips For Small-Team Project Managers",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "toggl.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://pressbooks.ulib.csuohio.edu/project-management-navigating-the-complexity/chapter/6-7-developing-and-managing-a-project-team/",
+        "title": "6.7 Developing and Managing a Project Team - Pressbooks@MSL",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pressbooks.ulib.csuohio.edu",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://pm.stackexchange.com/questions/22426/how-to-manage-many-small-projects",
+        "title": "How to manage many small projects?",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pm.stackexchange.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jK-MCfKuixo&t=1",
+        "title": "Organize Team Projects Like a Pro in Microsoft Planner, Video, watch on YouTube",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:40:34.115Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "how to create a project timeline",
+    "queryGroups": [
+      "How-to"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "To create a project timeline, define your project scope and deliverables, list all required tasks and milestones, estimate task durations, map dependencies, and plot everything onto a visual schedule. \nStep-by-Step Guide\nDefine scope and goals: Clarify deliverables, resources, and overall deadlines before mapping dates.\nList tasks and milestones: Break work into actionable tasks and mark major checkpoints, approvals, or phase endings as milestones.\nEstimate durations: Base time estimates on past projects, team input, workload capacity, and risk buffers for reviews or unknowns.\nMap dependencies: Identify tasks that must finish before others start (finish-to-start) or run in parallel (start-to-start).\nAssign owners and dates: Pair each task with a responsible person, start date, and due date.\nBuild and share the visual: Plot tasks and milestones in a timeline, Gantt chart, or spreadsheet, share it with stakeholders, and update it as blockers arise. \nTools and Templates\nSpreadsheets: Build a Gantt-style bar chart or timeline table using Wrike's Excel timeline guide, or use a built-in timeline view in Google Sheets. \nProject management software: Use Asana for pre-built timeline, milestone, and Kanban templates, or follow Microsoft Support to display key tasks and milestones in Microsoft Project. \nThese tutorials demonstrate how to build visual project timelines in Excel, Google Sheets, and Microsoft Project:\n7m\nHow to create a project timeline in Excel\n4.1K views · 1 year ago\nYouTube · GanttPRO\n1m\nCreate a PROJECT TIMELINE in 3 minutes (Google Sheets, but No...\n3.7K views · 10 months ago\n6:35\nHow to Make Timelines in Microsoft Project Fast!\n1.5K views · 1 year ago\nYouTube · ITsEasyTraining1st\nMicrosoft Project timeline: Displays big-picture project information, key tasks, and milestones for status meetings, sharing in Po...\n# When to use it Show task duration, sequencing, overlap, and deadline risks Kanban timeline template Tracking project work by sta...\nCreate a PROJECT TIMELINE in 3 minutes (Google Sheets, but No...\nTo create a project timeline in Google Sheets, go to \"Insert\" and select \"Timeline\". Specify the data range, typically from the fi...\n1m\nShow all",
+    "brandMentioned": true,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": [
+        "https://asana.com/resources/create-project-management-timeline-template"
+      ]
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 6,
+    "citedDomains": [
+      "asana.com",
+      "support.microsoft.com",
+      "wrike.com",
+      "youtube.com",
+      "bnsme.starchapter.com",
+      "notion.com"
+    ],
+    "citations": [
+      {
+        "url": "https://asana.com/resources/create-project-management-timeline-template",
+        "title": "How to Create a Project Timeline: Template, Steps & Examples [2026] • Asana",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/project/create-a-timeline-in-project",
+        "title": "Create a timeline in Project | Microsoft Support",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "support.microsoft.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.wrike.com/blog/create-project-timeline-excel/",
+        "title": "How to create a project timeline in Excel (3 methods + an alternative)",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "wrike.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2lReKHiy2KY&t=70",
+        "title": "Create a PROJECT TIMELINE in 3 minutes (Google Sheets, but No ..., Video, watch on YouTube",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://bnsme.starchapter.com/blog/accelerate-your-productivity",
+        "title": "How to Create the Perfect Project Timeline",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "bnsme.starchapter.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.notion.com/blog/project-timeline",
+        "title": "Create a project timeline to visualize progress - Notion",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "notion.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:40:54.5Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "what is a gantt chart",
+    "queryGroups": [
+      "How-to"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "A Gantt chart is a horizontal bar chart used in project management to visualize tasks, schedules, and progress over time. It lists project tasks vertically on the left and displays a timeline horizontally across the top, using bar length and position to show when each task starts, how long it lasts, and when it ends. \nKey Elements\nTask list: Individual tasks or subtasks broken down from the project scope.\nTimeline: Dates or time intervals (days, weeks, months) along the horizontal axis.\nGantt bars: Horizontal bars showing each task's start date, end date, and duration.\nDependencies: Lines or arrows connecting tasks that must happen in sequence or rely on one another.\nMilestones: Markers highlighting key checkpoints, deadlines, or deliverables.\nProgress & owners: Shading or percentages showing completion, alongside team members assigned to each task. \nUsage Examples\nTeams use Gantt charts whenever timing, task order, and coordination matter, such as: \nWebsite or software launches: Sequencing copywriting, design, development, and testing.\nConstruction and manufacturing: Coordinating overlapping workstreams, materials, and strict deadlines.\nMarketing campaigns and events: Tracking planning steps, deadlines, and team responsibilities. \nSynonyms & Related Terms\nGantt charts are sometimes referred to simply as bar charts (in scheduling contexts) or project timelines. Related scheduling tools include PERT charts (which focus on task networks and time estimates) and Kanban boards (which track workflow stages rather than calendar durations). \nYou can read more about how to structure one from the Association for Project Management or explore its history on Wikipedia. \nIf you are planning a project, share your project type, timeline, and key tasks so I can help outline a Gantt chart structure or suggest tools/templates to build one.\n# What is a Gantt chart? A Gantt chart is a project management tool assisting in the planning and scheduling of projects of all si...\n# What is a Gantt Chart? A Gantt chart, commonly used in project management, is one of the most popular and useful ways of showing...\n# Gantt chart A Gantt chart is a bar chart that illustrates a project schedule used in project management. It was designed and pop...\nShow all",
+    "brandMentioned": false,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [],
+      "citedTargetUrls": [
+        "https://asana.com/resources/gantt-chart-basics"
+      ]
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 11,
+    "citedDomains": [
+      "gantt.com",
+      "apm.org.uk",
+      "teamgantt.com",
+      "en.wikipedia.org",
+      "asana.com",
+      "canva.com",
+      "atlassian.com",
+      "youtube.com",
+      "forbes.com",
+      "figma.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.gantt.com/",
+        "title": "What is a Gantt Chart? Gantt Chart Software, Information, and History",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "gantt.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.apm.org.uk/resources/find-a-resource/gantt-chart/",
+        "title": "What Is a Gantt Chart? | Definition & Examples",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "apm.org.uk",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.teamgantt.com/resources/articles/gantt-chart",
+        "title": "Gantt Chart Guide: What It Is and How to Build One - TeamGantt",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "teamgantt.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gantt_chart",
+        "title": "Gantt chart - Wikipedia",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "en.wikipedia.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://asana.com/resources/gantt-chart-basics",
+        "title": "What is a Gantt Chart? Guide to Project Timelines [2026] • Asana",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.canva.com/online-whiteboard/gantt-chart/",
+        "title": "Gantt Chart: A Complete Guide (Definition & Examples) - Canva",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "canva.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.atlassian.com/agile/project-management/gantt-chart",
+        "title": "What is a Gantt Chart? Features & Benefits With Free Template | Atlassian",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "atlassian.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=g3kh9ADd5N8&t=39",
+        "title": "How to Understand and Build Gantt Charts, Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.forbes.com/advisor/business/software/what-is-a-gantt-chart/",
+        "title": "What Is A Gantt Chart? The Ultimate Beginner’s Guide – Forbes Advisor",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "forbes.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/88qjSH0wZWY",
+        "title": "What is a Gantt Chart?, Video, watch on YouTube",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.figma.com/resource-library/what-is-a-gantt-chart/",
+        "title": "What is a Gantt Chart? Definition + Examples | Figma",
+        "sourceOrder": 11,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "figma.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:41:06.2Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "how to prioritize tasks at work",
+    "queryGroups": [
+      "How-to"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Prioritize tasks at work by listing everything on your plate, separating true urgency from long-term impact, and deciding what to do now, schedule, delegate, or drop. A structured approach keeps daily fires from crowding out high-value work. \nStep-by-Step Prioritization\nCapture every task: Write down projects, daily to-dos, meetings, and small admin items so nothing stays trapped in your head. \nCut low-value work first: Remove busywork, unnecessary meetings, and tasks that do not support your goals before ranking what remains. \nSeparate urgency from importance: Ask whether a task has a real, time-sensitive consequence (urgent) versus whether it moves major goals or outcomes forward (important). \nFactor in dependencies: Do quick blockers or approvals that unlock other people's work when they have high payoff, and sequence steps that must happen first. \nLimit active work: Focus on your top 1 to 3 priorities at a time rather than juggling many tasks at once. \nPopular Frameworks\nEisenhower Matrix: Sort tasks into four boxes—do urgent and important tasks now, schedule important but not urgent work, delegate urgent but low-impact tasks, and drop or limit the rest. See HBS Online or Asana for detailed quadrant breakdowns. \nThree-Tier Buckets: Group work into high priority (tight deadlines or major deliverables), medium priority (important projects without immediate deadlines), and low priority (items to delay, delegate, or cut). \nPareto Principle (80/20): Identify the roughly 20% of tasks that drive 80% of your results and protect time for them first. \nWatch this walkthrough to see how to build a task list, separate urgency from importance, and apply the Eisenhower Matrix in daily work:\n3m\nHow to Prioritise Tasks Effectively Tips to Get More Done\n14 days ago\nYouTube · The Knowledge Academy\nPeople dealing with heavy workloads often emphasize separating real consequences from perceived pressure and protecting energy from constant reaction.\n“Burnout is a prioritization game. The worse you prioritize your life, the easier it is to burn out.”\n“For example, you could spend an hour responding to several low-priority emails or use that same hour to finish a proposal your team needs for an important client meeting.”\n“Will there be a clear, time-sensitive consequence if you don't prioritize it now? If you avoid it, will it snowball and create more stress later?”\nIf you share your current to-do list, deadlines, and role, I can help you sort them into a clear order for today or this week.\n# Using the Eisenhower Matrix with your team The Eisenhower Matrix divides tasks into four quadrants, based on their urgency and i...\nHow to Prioritize Tasks at Work | Step-by-Step Easy Process\nThis video will demonstrate how to prioritize tasks, an effective strategy for organization and efficiency in both work and person...\n4:53\nHow to Prioritize When EVERYTHING Feels Important\nTo prioritize tasks effectively, organize all tasks by project to see what you are working with. Next, sequence the tasks within e...\n10m\nShow all",
+    "brandMentioned": true,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": [
+        "https://asana.com/resources/eisenhower-matrix"
+      ]
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 10,
+    "citedDomains": [
+      "managementcenter.org",
+      "linkedin.com",
+      "asana.com",
+      "refactortalent.com",
+      "youtube.com",
+      "online.hbs.edu",
+      "atlassian.com",
+      "nikatime.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.managementcenter.org/resources/how-to-prioritize-work/",
+        "title": "The Management Center · 1 year ago",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "managementcenter.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.linkedin.com/top-content/productivity/workday-management-tips/tips-for-prioritizing-your-workload/",
+        "title": "Tips for Prioritizing Your Workload",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "linkedin.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://asana.com/resources/eisenhower-matrix",
+        "title": "The Eisenhower Matrix: How to Prioritize Your To-Do List [2026] • Asana",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://refactortalent.com/how-to-prioritize-tasks-at-work/",
+        "title": "How to Prioritize Tasks at Work When Everything Feels Important",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "refactortalent.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TpGFLsj4lZw&vl=en&t=56",
+        "title": "How to Prioritize When EVERYTHING Feels Important, Video, watch on YouTube",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zYUpf9Nd_HM",
+        "title": "How to Prioritize Tasks at Work | Step-by-Step Easy Process, Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://online.hbs.edu/blog/post/how-to-prioritize-tasks",
+        "title": "How to Prioritize Tasks Effectively Using the Eisenhower Matrix",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "online.hbs.edu",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6OrK7U7FbCo",
+        "title": "How to Prioritise Tasks Effectively (Using the Eisenhower Matrix, Pareto ..., Video, watch on YouTube",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.atlassian.com/blog/teamwork/prioritize-tasks-as-a-team",
+        "title": "How to prioritize tasks as a team when everything seems important - Inside Atlassian",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "atlassian.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.nikatime.com/blog/how-to-prioritize-tasks-when-everything-feels-urgent/",
+        "title": "How to Prioritize Tasks When Everything Feels Urgent - NikaTime",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "nikatime.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:41:23.011Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "what is agile project management",
+    "queryGroups": [
+      "How-to"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Agile project management is an iterative, flexible approach that delivers value in small increments rather than waiting until the end of a project. Rooted in the Agile Manifesto, it prioritizes adaptability, customer collaboration, and continuous improvement over rigid upfront plans. \nHow Agile Works\nInstead of completing phases sequentially like traditional waterfall management, Agile teams divide work into short cycles—often called sprints or iterations (typically one to four weeks). \nIncremental delivery: Each cycle produces a usable piece of work or product increment for review and feedback.\nFrequent adaptation: Teams reassess priorities and adjust plans regularly based on stakeholder feedback and changing requirements.\nCross-functional collaboration: Self-organizing teams work closely together and communicate often. \nUsers on Reddit r/learnprogramming agree that common practices—such as two-week sprints, daily standups, sprint planning, and retrospectives—help teams stay communicative and adaptable, though real-world execution varies. \nCommon Frameworks & Approaches\nAgile is an umbrella mindset rather than a single rigid rulebook. Popular frameworks and methods include: \nScrum: Uses time-boxed sprints, daily check-ins, and review/retrospective ceremonies.\nKanban: Visualizes workflow on boards and limits work in progress to match team capacity.\nLean: Focuses on cutting waste and improving process efficiency.\nHybrid: Combines Agile execution with traditional planning where fixed milestones or compliance require more structure. \nUsage Examples\nSoftware & product development: Building apps or features in short releases so teams can test ideas and respond to user feedback early.\nMarketing & operations: Running campaigns or projects in rapid cycles to pivot quickly when performance data or priorities shift.\nDisaster response & site work: Coordinating fast assessments, reprioritizing tasks, and adapting plans as real-time conditions change. \nFor more details on Agile principles and frameworks, see APM, PMI, and Atlassian. \nRelated Terms & Synonyms\nIn project management, people often refer to Agile alongside or interchangeably with terms such as:\nIterative or incremental project management / development\nAdaptive project management\nLean or Scrum (often used as shorthand when a team follows a specific Agile framework) \nWould you like to explore a specific Agile framework (like Scrum or Kanban), compare Agile vs. Waterfall, or see how to apply Agile to a particular type of project?\nAgile project management: Iterative, incremental approach delivering value and benefits throughout a project life cycle rather tha...\nAgile project management: Supplements traditional project management (TPM) via iterative cycles and usable product increments to a...\nAgile Project Management | Explained in 10 Minutes\nAgile project management is a flexible and iterative approach to delivering a project, ideal for situations involving many changes...\n9:55\nShow all",
+    "brandMentioned": false,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 13,
+    "citedDomains": [
+      "apm.org.uk",
+      "coursera.org",
+      "pmi.org",
+      "reddit.com",
+      "agilealliance.org",
+      "ibm.com",
+      "youtube.com",
+      "atlassian.com",
+      "elmhurst.edu"
+    ],
+    "citations": [
+      {
+        "url": "https://www.apm.org.uk/resources/find-a-resource/agile-project-management/",
+        "title": "What Is Agile Project Management? | APM Methodology & Definition",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "apm.org.uk",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.coursera.org/articles/what-is-agile-a-beginners-guide",
+        "title": "What is Agile Project Management? | Coursera",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "coursera.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.pmi.org/learning/library/agile-project-management-mandate-changing-requirements-7043",
+        "title": "Project Management Institute",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "pmi.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/learnprogramming/comments/tgnrhz/what_is_agile_and_why_is_it_important/",
+        "title": "What is Agile and why is it important? : r/learnprogramming - Reddit",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://agilealliance.org/agile101/",
+        "title": "What is Agile? | Agile 101",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "agilealliance.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/agile-project-management",
+        "title": "What Is Agile Project Management? | IBM",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "ibm.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=h-Z9G2G_vdk&t=44",
+        "title": "What Is Agile Project Management?, Video, watch on YouTube",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.atlassian.com/agile/project-management",
+        "title": "What is Agile Project Management? | Atlassian",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "atlassian.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ihhNWV9vHX0",
+        "title": "Agile Project Management | Explained in 10 Minutes, Video, watch on YouTube",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/PGE1jMR5gGA",
+        "title": "Agile for Beginners: Quick & Simple!, Video, watch on YouTube",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/shorts/qVQebfbxm_c",
+        "title": "Agile vs Waterfall vs Hybrid – What's the Difference?, Video, watch on YouTube",
+        "sourceOrder": 11,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=4Ugsu2n2cLE&t=26",
+        "title": "What is Agile? | Atlassian Answered, Video, watch on YouTube",
+        "sourceOrder": 12,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.elmhurst.edu/blog/agile-project-management-a-game-changer-for-modern-projects/",
+        "title": "Agile Project Management: A Game-Changer for Modern Projects",
+        "sourceOrder": 13,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "elmhurst.edu",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:41:44.4Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "how to run a sprint planning meeting",
+    "queryGroups": [
+      "How-to"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "To run a sprint planning meeting, bring the Product Owner, Scrum Master, and Developers together at the start of the sprint to set a Sprint Goal, select Product Backlog items, and map out how to complete the work. The session should answer three core questions: why the sprint is valuable, what can be done, and how the work will get done. \nBefore the Meeting\nRefine the backlog: Ensure top Product Backlog items have clear acceptance criteria, known dependencies, and realistic estimates before planning starts. \nCheck capacity: Factor in team availability, holidays, time off, and non-sprint commitments. \nSet a timebox: Keep planning focused—often around 1 to 2 hours for a two-week sprint, with a Scrum Guide maximum of 8 hours for a one-month sprint. As Mountain Goat Software explains, if meetings drag on, weak backlog refinement or over-planning tasks is often the real cause. Users on Reddit agree that prioritizing planning effectiveness over strict speed matters, and moving heavy backlog discussions into a separate refinement session helps keep planning streamlined. \nDuring the Meeting\nDefine the Sprint Goal (Why): The Product Owner presents top priorities and product context so the team can shape a clear Sprint Goal. \nSelect the scope (What): Developers review top backlog items, ask clarifying questions, and choose what fits within their capacity and historical velocity. \nPlan the execution (How): Developers break selected items into actionable steps or tasks, note dependencies or risks, and confirm everyone shares the same Definition of Done. \nAfter the Meeting\nPublish the Sprint Plan: Make the Sprint Goal, selected backlog items, and initial tasks visible to the whole team.\nStart executing: Move into daily stand-ups to track progress, surface blockers, and adapt the plan as needed. For a structured checklist, see the Atlassian sprint planning guide. \nWatch these videos for practical facilitation tips, agendas, and real-world sprint planning workflows:\n2m\nHow To RUN an Effective Sprint Planning Meetings? | Top 6 Tips\n1 year ago\nYouTube · Agilemania\n5:24\nSprint Planning in Scrum: How It Really Works\n2.6K views · 11 months ago\n58s\n63K views · 4 years ago\nYouTube · Scrum.org\nIf you share your sprint length (such as one or two weeks), team size, and biggest planning bottleneck, I can tailor a step-by-step agenda for your team.\nPlanning Duration and Effectiveness: Sprint Planning meetings should prioritize effectiveness over strict time efficiency. It is a...\nStep one: Prep for the sprint planning meeting. Running a great sprint planning meeting requires a bit of discipline. The product...\nThe result should be a Sprint Goal, a selected set of Product Backlog items, and enough of a plan for Developers to begin responsi...\nShow all",
+    "brandMentioned": false,
+    "domainCited": false,
+    "matchEvidence": {
+      "matchedNames": [],
+      "citedTargetUrls": []
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 13,
+    "citedDomains": [
+      "mountaingoatsoftware.com",
+      "youtube.com",
+      "reddit.com",
+      "business.adobe.com",
+      "atlassian.com",
+      "agilealliance.org",
+      "liminalarc.co",
+      "agile-academy.com"
+    ],
+    "citations": [
+      {
+        "url": "https://www.mountaingoatsoftware.com/agile/scrum/meetings/sprint-planning-meeting",
+        "title": "Sprint Planning Meeting in Scrum - Mountain Goat Software",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "mountaingoatsoftware.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=FC7WH7OPQqg&t=95",
+        "title": "Sprint Planning Meetings | 12 Tips To Run Them Like a Scrum Pro, Video, watch on YouTube",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=keaOhBuy8jg&t=72",
+        "title": "How To Run Sprint Planning in 30 Minutes or Less, Video, watch on YouTube",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/scrum/comments/1fu4im2/looking_for_advicestructure_to_run_effective/",
+        "title": "Looking for advice/structure to run effective sprint planning - Reddit",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://business.adobe.com/blog/basics/sprint-planning",
+        "title": "What is sprint planning? Here’s everything you will need to know",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "business.adobe.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=bT30zGIfaW8",
+        "title": "Sprint Planning in Scrum: How It Really Works, Video, watch on YouTube",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.atlassian.com/agile/scrum/sprint-planning",
+        "title": "Sprint planning meeting guide - Atlassian",
+        "sourceOrder": 7,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "atlassian.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://agilealliance.org/glossary/sprint-planning/",
+        "title": "Sprint Planning | Agile Alliance",
+        "sourceOrder": 8,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "agilealliance.org",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.liminalarc.co/2012/08/simple-cheat-sheet-to-sprint-planning-meeting/",
+        "title": "Sprint Planning Meeting: A Simple Cheat Sheet - LiminalArc",
+        "sourceOrder": 9,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "liminalarc.co",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.agile-academy.com/en/scrum-master/sprint-planning-meeting/",
+        "title": "Sprint Planning Meeting in Scrum - Agile Academy",
+        "sourceOrder": 10,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "agile-academy.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=bggGoE8w6o4",
+        "title": "How to Facilitate Sprint Planning",
+        "sourceOrder": 11,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fZ_JYj_LaS4",
+        "title": "Scrum meetings: The complete guide [2025]",
+        "sourceOrder": 12,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=iU4jstv7YNY&vl=en",
+        "title": "Sprint Planning Explained: Build Better Agile Teams",
+        "sourceOrder": 13,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:42:03.101Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "asana pricing",
+    "queryGroups": [
+      "Brand"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Asana offers a free Personal plan and paid plans starting at $10.99 per user/month (billed annually) for Starter and $24.99 per user/month (billed annually) for Advanced. You can view full plan details on Asana. \nPlan Breakdown\nPersonal: $0/month for up to 2 users. Covers basic tasks, projects, messages, and list/board/calendar views. \nStarter: $10.99/user/month (billed annually) or $13.49/user/month (billed monthly). Designed for teams up to 500 users; adds timeline/Gantt views, custom fields, forms, rules/automations, and basic AI features. \nAdvanced: $24.99/user/month (billed annually) or $30.49/user/month (billed monthly). Built for cross-team coordination with goals, portfolios, workload management, approvals, proofing, and expanded AI limits. \nEnterprise & Enterprise+: Custom pricing. Adds SAML SSO, advanced admin and security controls, custom branding, and (on Enterprise+) compliance features like HIPAA. \nAdditional Costs to Keep in Mind\nSeat blocks & minimums: Paid plans require multiple seats, and seats between 6 and 30 users may be sold in blocks of 5.\nAI usage: Plans include monthly AI limits/credits (such as AI Teammates, Asana Dash, and AI Studio), with extra requests or credits available via add-on packs or on-demand pricing.\nAdd-ons: Optional extras include Timesheets and Budgets, Compliance management, and Permissions management.\nDiscounts: Eligible 501(c)(3) nonprofits can receive annual plan discounts. \nTo help narrow down the right tier and estimate your cost, share:\nYour team size and billing preference (monthly vs. annual)\nThe key features you need (such as timelines, portfolios, time tracking, or SSO)\nWhether you qualify as a nonprofit or need AI add-ons\nAsana plans: Personal ($0, up to 2 users); Starter ($10.99/user/month annually or $13.49 monthly, unlimited users); Advanced ($24.\nAsana Starter Plan: AI Teammates (30+ prebuilt agents for marketing, ops, IT, manufacturing, retail, professional services, health...\nYouTube·MinorCo\n7m\nAsana Pricing Explained (2026): Which Plan Should You Choose?\nCapterra\nAsana has 5 different plans. The pricing starts at $10.99 per user per month with a free plan available. Personal. $0.00. Personal...\nActivepieces\n# Frequently asked questions about Asana pricing Through their non-profit program, Asana provides a significant price reduction fo...\nsuperdupr.com\nAs of October 11, 2026, Asana Starter costs $10.99 per user a month billed annually or $13.49 billed monthly, Advanced costs $24.9...",
+    "brandMentioned": true,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": [
+        "https://asana.com/pricing",
+        "https://asana.com/plan/starter"
+      ]
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 6,
+    "citedDomains": [
+      "asana.com",
+      "youtube.com",
+      "capterra.com",
+      "activepieces.com",
+      "superdupr.com"
+    ],
+    "citations": [
+      {
+        "url": "https://asana.com/pricing",
+        "title": "Asana Pricing | Personal, Starter, Advanced, & Enterprise plans • Asana",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://asana.com/plan/starter",
+        "title": "Asana Starter Plan Features & Overview • Asana • Asana",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ztJwFfWDko0&t=105",
+        "title": "Asana Pricing Explained (2026): Which Plan Should You Choose?, Video, watch on YouTube",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "youtube.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.capterra.com/p/184581/Asana-PM/pricing/",
+        "title": "Asana Pricing 2026 - Capterra",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "capterra.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.activepieces.com/blog/asana-pricing-2026-plans-tiers-and-real-costs",
+        "title": "Asana Pricing 2026: Plans, Tiers, and Real Costs",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "activepieces.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://superdupr.com/blog/asana-pricing",
+        "title": "Asana Pricing in 2026: Starter vs Advanced, Seat Blocks, and What ...",
+        "sourceOrder": 6,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "superdupr.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:42:15.001Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  },
+  {
+    "schemaVersion": "1.0",
+    "query": "is asana free",
+    "queryGroups": [
+      "Brand"
+    ],
+    "country": "US",
+    "language": "en",
+    "status": "captured",
+    "aiOverviewFound": true,
+    "answerText": "Yes, Asana has a free Personal plan for up to 2 users. \nWhat’s Included (Free Personal Plan)\nUsers: Up to 2 people.\nTasks & Projects: Unlimited tasks and projects.\nViews: List, board, and calendar views.\nApps & Integrations: iOS and Android apps, plus 100+ integrations (such as Slack, Google Calendar, Gmail, and Zoom). \nKey Limitations\nTeam size: Adding a 3rd user requires upgrading to a paid plan.\nMissing features: No timeline/Gantt views, custom fields, forms, reporting dashboards, or automation rules. \nPaid Plans (When You Need More)\nStarter: Starts at $10.99 per user/month billed annually (or $13.49 billed monthly), with a 2-seat minimum.\nAdvanced: Starts at $24.99 per user/month billed annually (or $30.49 billed monthly), with a 2-seat minimum. \nOn Reddit, opinions on Asana's free tier and two-seat minimum are mixed: some users feel restrictions and paid minimums hurt solo users and small teams, while others note that Asana is a business and limited free tiers are standard to drive upgrades. You can compare tiers on Asana Pricing or explore the free tier on Asana Personal. \nIf you share how many team members you have and which features (like timelines, custom fields, or automations) you need, I can tell you if the free plan fits or estimate your cost.\nPersonal. For one or two people managing personal projects. $0. Free forever. Sign up. Manage tasks and personal to-dos: · $0. Fre...\nAsana Personal: Free personal productivity plan for solo work, side hustles, life events, and personal growth; includes up to 2 us...\nr/Asana\nAsana Feature Removal and Pricing: Asana has been progressively removing features from its free tier, impacting single users and s...\nShow all",
+    "brandMentioned": true,
+    "domainCited": true,
+    "matchEvidence": {
+      "matchedNames": [
+        "Asana"
+      ],
+      "citedTargetUrls": [
+        "https://asana.com/pricing",
+        "https://asana.com/plan/personal"
+      ]
+    },
+    "competitorsMentioned": [],
+    "competitorDomainsCited": [],
+    "citationCount": 5,
+    "citedDomains": [
+      "asana.com",
+      "rock.so",
+      "reddit.com",
+      "spendhound.com"
+    ],
+    "citations": [
+      {
+        "url": "https://asana.com/pricing",
+        "title": "Asana Pricing | Personal, Starter, Advanced, & Enterprise plans",
+        "sourceOrder": 1,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://asana.com/plan/personal",
+        "title": "Asana Personal • Asana",
+        "sourceOrder": 2,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "asana.com",
+        "matchedTarget": "asana.com",
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.rock.so/blog/asana-pricing",
+        "title": "Asana Pricing 2026: Plans, Real Costs and Free Plan Limits - Rock",
+        "sourceOrder": 3,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "rock.so",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.reddit.com/r/Asana/comments/1jggf8u/more_free_features_removed/",
+        "title": "More Free Features Removed : r/Asana - Reddit",
+        "sourceOrder": 4,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "reddit.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      },
+      {
+        "url": "https://www.spendhound.com/marketplace/asana-pricing",
+        "title": "Asana Pricing 2026: Plans, Spend Data, and How to Pay Less",
+        "sourceOrder": 5,
+        "sourceKind": "undifferentiated_reference",
+        "attributionEvidence": "google_aio_source",
+        "domain": "spendhound.com",
+        "matchedTarget": null,
+        "matchedCompetitor": null
+      }
+    ],
+    "warningCodes": [],
+    "attempts": 1,
+    "capturedAt": "2026-11-27T10:42:35.109Z",
+    "charged": true,
+    "googlePage": null,
+    "notes": null
+  }
+]
